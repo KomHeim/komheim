@@ -1,6 +1,6 @@
 # Hey, I’m Monk-e 🐒
 
-The other monkeys say I have too many ideas and get distracted easi—wait, what’s that signal?
+The other monkeys say I have too many ideas and get distracted easily
 
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-115E59?style=flat-square&logo=owasp&logoColor=white)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-2756AD?style=flat-square&logo=kubernetes&logoColor=white)](https://github.com/KomHeim/Kubernetes-cheat-sheet)
