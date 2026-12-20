@@ -8,3 +8,5 @@ The other monkeys say I have too many ideas and get distracted easily
 ![Automation](https://img.shields.io/badge/Automation-374151?style=flat-square&logo=githubactions&logoColor=white)
 
 I like figuring out how things work. Sometimes that means tuning a radio or reverse engineering software. I also experiment with AI and automation, especially when a five-minute task looks like it could use a weekend of coding.
+
+latest stable release: v25.07 (16 March 2019)
