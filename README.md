@@ -1,4 +1,4 @@
-# Hey
+# My name is Paul
 
 Interested in a little bit of everything trying to feel a sense of wonder
 
