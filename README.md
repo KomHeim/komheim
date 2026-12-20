@@ -1,6 +1,6 @@
 # Hey
 
-Interested in a little bit of everything, always chasing novelty.
+Interested in a little bit of everything trying to feel a sense of wonder
 
 Currently exploring:
 
